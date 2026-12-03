@@ -1,6 +1,6 @@
 import { jsPDF } from 'jspdf';
 import { ResumeRecord } from '../types';
-import { SECTION_LABELS } from '../data/templates';
+const SECTION_LABELS: any = {} ;
 
 function hexToRgb(hex: string): [number, number, number] {
   const clean = (hex || '').replace('#', '').trim();
