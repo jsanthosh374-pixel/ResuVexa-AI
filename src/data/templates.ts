@@ -27,6 +27,8 @@ export function createDefaultDesign(templateId: string = "modern") {
     fontFamily: "Inter",
     fontSize: 14,
     spacing: 1.2,
+    headerStyle: "left",
+    layout: "single",
     colorCombination: COLOR_COMBINATIONS[0],
   };
 }
